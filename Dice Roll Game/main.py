@@ -7,6 +7,7 @@ def dice_roll():
 
         if type(choice)!=int:
             print("Kindly enter a number!")
+            break
         
         if choice not in possibilities:
             print("Enter a valid number!! ")
